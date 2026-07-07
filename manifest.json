@@ -1,0 +1,9 @@
+{
+  "name": "Playlist Curator",
+  "description": "Analiza una playlist, detecta canciones que no encajan y añade recomendaciones que sí pegan",
+  "preview": "cover.png",
+  "main": "index.js",
+  "readme": "README.md",
+  "icon": "<svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M8 1a1 1 0 0 1 1 1v1.06A5.5 5.5 0 0 1 13.94 8H15a1 1 0 1 1 0 2h-1.06A5.5 5.5 0 0 1 9 14.94V16a1 1 0 1 1-2 0v-1.06A5.5 5.5 0 0 1 2.06 10H1a1 1 0 1 1 0-2h1.06A5.5 5.5 0 0 1 7 3.06V2a1 1 0 0 1 1-1Zm0 3.5A4.5 4.5 0 1 0 8 13a4.5 4.5 0 0 0 0-8.5ZM6.5 6l3 2-3 2V6Z\" fill=\"currentColor\"/></svg>",
+  "active-icon": "<svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M8 1a1 1 0 0 1 1 1v1.06A5.5 5.5 0 0 1 13.94 8H15a1 1 0 1 1 0 2h-1.06A5.5 5.5 0 0 1 9 14.94V16a1 1 0 1 1-2 0v-1.06A5.5 5.5 0 0 1 2.06 10H1a1 1 0 1 1 0-2h1.06A5.5 5.5 0 0 1 7 3.06V2a1 1 0 0 1 1-1Zm-1.5 5v4l3-2-3-2Z\" fill=\"currentColor\"/></svg>"
+}
